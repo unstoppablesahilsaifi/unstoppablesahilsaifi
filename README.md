@@ -7,7 +7,7 @@
 ---
 
 ## 🧑‍💻 About Me
-- 💼 **Application Engineer** at **Newgen Software** with 4+ years of experience in **Java, Spring Boot, REST APIs, SQL, and Production Support**.  
+- 💼 L2 Application Engineer with 4+ years of experience in **Java, Spring Boot, REST APIs, SQL, and Production Support**.  
 
 🏆 Hands-on with **Banking, Aviation, Healthcare, and Cloud-based projects**. 
 
