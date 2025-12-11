@@ -21,7 +21,7 @@
 
 ## 💼 Professional Experience
 <details>
-<summary>📌 Newgen Software — Application Engineer (Jul 2022 - Present)</summary>
+<summary>📌 Newgen Software — Application Engineer (Jul 2022 - Aug 2025)</summary>
 
 - Managed **production deployments** on JBoss and coordinated **DR activities** for high availability.  
 - Implemented **SQL-based fixes**, SSL updates, and scheduler optimizations.  
